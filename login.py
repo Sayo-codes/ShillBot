@@ -7,9 +7,10 @@ import sys
 from telethon import TelegramClient
 from telethon.sessions import SQLiteSession
 
-API_ID = 35483512
-API_HASH = "cc591ecf72dde80d403391b191c5a9c4"
-PHONE = "+2349135655752"
+import config
+API_ID = config.API_ID
+API_HASH = config.API_HASH
+PHONE = config.PHONE
 
 async def main():
     print("Telegram Login Script")

@@ -10,3 +10,15 @@ __pycache__/
 # IDE
 .vscode/
 .idea/
+
+# Sensitive test files (contain API credentials)
+test_send.py
+test_real_post.py
+test_lounges.py
+test_all_lounges.py
+
+# Personal content (replace with your own)
+messages/
+lounges.txt
+lounges_verified.txt
+lounges_working.txt
